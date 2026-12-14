@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "My English Subtitles for YouTube",
+  "version": "1.0",
+  "description": "Load an .srt subtitle file and show it over any YouTube video. Remembers the file per video.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
